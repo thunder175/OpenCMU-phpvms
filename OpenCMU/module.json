@@ -1,0 +1,10 @@
+{
+    "name": "OpenCMU",
+    "alias": "opencmu",
+    "description": "OpenCMU flight reporting and dispatch",
+    "active": 1,
+    "order": 0,
+    "providers": ["Modules\\OpenCMU\\Providers\\OpenCMUServiceProvider"],
+    "files": [],
+    "requires": []
+}
