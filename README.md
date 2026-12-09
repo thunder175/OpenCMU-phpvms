@@ -2,6 +2,11 @@
 
 Milestone 1 opens a reporting session for a pilot's phpVMS bid, imports signed OUT reports from a saved Hoppie PEEK response, and displays them under **Admin → Add-ons → OpenCMU Dispatch**. The baseline is stock phpVMS **7.0.13**, commit `057a06b97e781460c5418a40dd6f8bc02f609b5d`. [phpVMS 7.0.13 source](https://github.com/phpvms/phpvms/tree/7.0.13)
 
+## Documentation
+
+- [Operator guide](docs/OPERATOR-GUIDE.md) covers installation, offline replay, and troubleshooting.
+- [Development plan](docs/DEVELOPMENT-PLAN.md) covers the architecture, milestones, and CPX staging acceptance.
+
 ## Install
 
 Copy this repository's `OpenCMU/` directory to `modules/OpenCMU/` in an installed phpVMS instance. The module uses phpVMS's existing dependencies. In the phpVMS `.env`, set:
